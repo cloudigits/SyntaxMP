@@ -1,0 +1,218 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../syntaxmp/0.3.0-js1/syntaxmp-0.3.0-js1.module",
+    "group": "com.gallatinapps.syntaxmp",
+    "module": "syntaxmp",
+    "version": "0.3.0-js1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.3.21"
+          }
+        },
+        {
+          "group": "com.gallatinapps.syntaxmp",
+          "module": "syntaxmp-tokenizer",
+          "version": {
+            "requires": "0.3.0-js1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-js-0.3.0-js1.klib",
+          "url": "syntaxmp-js-0.3.0-js1.klib",
+          "size": 3491037,
+          "sha512": "3a55e43660c6d7a31d7ba63f41539125a3b6bf7ea5354b0887245f854fac16914f914b6424cdf2d80371f7e4bc8fadbc20a37be62bccadfeebe7f0b0519a6e3a",
+          "sha256": "9927d22120566a7f42f1433f7c309c48eb29a3b424ddd2d65ba6dee912d48b43",
+          "sha1": "c483d9d4561b40a042cc7273d7080f554d132fb2",
+          "md5": "e3da0b1e96bb15c98bc920badca7be70"
+        }
+      ]
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.3.21"
+          }
+        },
+        {
+          "group": "com.gallatinapps.syntaxmp",
+          "module": "syntaxmp-tokenizer",
+          "version": {
+            "requires": "0.3.0-js1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-js-0.3.0-js1.klib",
+          "url": "syntaxmp-js-0.3.0-js1.klib",
+          "size": 3491037,
+          "sha512": "3a55e43660c6d7a31d7ba63f41539125a3b6bf7ea5354b0887245f854fac16914f914b6424cdf2d80371f7e4bc8fadbc20a37be62bccadfeebe7f0b0519a6e3a",
+          "sha256": "9927d22120566a7f42f1433f7c309c48eb29a3b424ddd2d65ba6dee912d48b43",
+          "sha1": "c483d9d4561b40a042cc7273d7080f554d132fb2",
+          "md5": "e3da0b1e96bb15c98bc920badca7be70"
+        }
+      ]
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "files": [
+        {
+          "name": "syntaxmp-js-0.3.0-js1-sources.jar",
+          "url": "syntaxmp-js-0.3.0-js1-sources.jar",
+          "size": 6710,
+          "sha512": "d4a628afc5fc33d7f5e1cd9c2f3da3c996cad08296004e7ff278591cf123b03f5d37234c497fc3ffefbd4ffd3153c57573d1e54e626768af4cfd0b61135c7089",
+          "sha256": "cb0fa2f44f8962a34fb285bd09c31c69c40ae58a562876cd79d21d97e00c75e8",
+          "sha1": "546904e8be27422d62b3160dcfae5032d0f59f8e",
+          "md5": "faff175722915bc7ccb750f15a494e99"
+        }
+      ]
+    },
+    {
+      "name": "jsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-dom-api-compat",
+          "version": {
+            "requires": "2.3.21"
+          }
+        },
+        {
+          "group": "com.gallatinapps.syntaxmp",
+          "module": "syntaxmp-tokenizer",
+          "version": {
+            "requires": "0.3.0-js1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-0.3.0-js1.kotlin_resources.zip",
+          "url": "syntaxmp-js-0.3.0-js1-kotlin_resources.kotlin_resources.zip",
+          "size": 356,
+          "sha512": "ce598437c789676a9c442f1b43a0a2a0c3dd64c06b900c2cc27d32cc78b737d87894029401079c6cb6cfd6f29d992a93aabca95d7cb537b035cff02d3eec9e59",
+          "sha256": "2d165675f768adaf4f78fa0c04e49e21670f727b9fdb67e2d5052d0bc883fb8c",
+          "sha1": "57aed00a667fe07662816a7620c7751840c5f824",
+          "md5": "ba64da5d6de0b1351f743abfed5bca7d"
+        }
+      ]
+    }
+  ]
+}

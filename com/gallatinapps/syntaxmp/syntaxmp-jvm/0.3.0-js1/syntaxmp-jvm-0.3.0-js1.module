@@ -1,0 +1,144 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../syntaxmp/0.3.0-js1/syntaxmp-0.3.0-js1.module",
+    "group": "com.gallatinapps.syntaxmp",
+    "module": "syntaxmp",
+    "version": "0.3.0-js1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.gallatinapps.syntaxmp",
+          "module": "syntaxmp-tokenizer",
+          "version": {
+            "requires": "0.3.0-js1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-jvm-0.3.0-js1.jar",
+          "url": "syntaxmp-jvm-0.3.0-js1.jar",
+          "size": 22356,
+          "sha512": "66d9d19bcb60a0079cffc07c8c37e513d6c89508a3e532a9cf38d37beff16abcc3990f9d133beefe73d2fe8eb8b6ebba40f9d29dc073dc26a6773a753c2cba8e",
+          "sha256": "eb4c6e8ced1ec28f0599c2cf066be292cb945aac940483d01b99811e4d0034bd",
+          "sha1": "fc5804d10cbbf184d386dcd07d7eb2670ed286e2",
+          "md5": "4c59e99e1dd2a18ffec301dc27a970a1"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.gallatinapps.syntaxmp",
+          "module": "syntaxmp-tokenizer",
+          "version": {
+            "requires": "0.3.0-js1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.desktop",
+          "module": "desktop-jvm-macos-arm64",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-jvm-0.3.0-js1.jar",
+          "url": "syntaxmp-jvm-0.3.0-js1.jar",
+          "size": 22356,
+          "sha512": "66d9d19bcb60a0079cffc07c8c37e513d6c89508a3e532a9cf38d37beff16abcc3990f9d133beefe73d2fe8eb8b6ebba40f9d29dc073dc26a6773a753c2cba8e",
+          "sha256": "eb4c6e8ced1ec28f0599c2cf066be292cb945aac940483d01b99811e4d0034bd",
+          "sha1": "fc5804d10cbbf184d386dcd07d7eb2670ed286e2",
+          "md5": "4c59e99e1dd2a18ffec301dc27a970a1"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "syntaxmp-jvm-0.3.0-js1-sources.jar",
+          "url": "syntaxmp-jvm-0.3.0-js1-sources.jar",
+          "size": 6710,
+          "sha512": "d4a628afc5fc33d7f5e1cd9c2f3da3c996cad08296004e7ff278591cf123b03f5d37234c497fc3ffefbd4ffd3153c57573d1e54e626768af4cfd0b61135c7089",
+          "sha256": "cb0fa2f44f8962a34fb285bd09c31c69c40ae58a562876cd79d21d97e00c75e8",
+          "sha1": "546904e8be27422d62b3160dcfae5032d0f59f8e",
+          "md5": "faff175722915bc7ccb750f15a494e99"
+        }
+      ]
+    }
+  ]
+}

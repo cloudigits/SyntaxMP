@@ -1,0 +1,197 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../syntaxmp/0.3.0-js1/syntaxmp-0.3.0-js1.module",
+    "group": "com.gallatinapps.syntaxmp",
+    "module": "syntaxmp",
+    "version": "0.3.0-js1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "com.gallatinapps.syntaxmp",
+          "module": "syntaxmp-tokenizer",
+          "version": {
+            "requires": "0.3.0-js1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-wasm-js-0.3.0-js1.klib",
+          "url": "syntaxmp-wasm-js-0.3.0-js1.klib",
+          "size": 29796,
+          "sha512": "3bea2d61368420d259fdfbc4757e12093d598c474b15e3e91025bc88fd03cab9be7b35409ae27211fa42937fac518821572d7dfcf1c5e31016d229520b2a1a63",
+          "sha256": "69f3f5bfb434b35093e6dd2313ef67d4e6d44658afbccc7ec34c22ef51500356",
+          "sha1": "1b8fe7476486134453e54318b2ffac914a5c2eba",
+          "md5": "d1ddefa8f18d2807126823e6aae3a13d"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "com.gallatinapps.syntaxmp",
+          "module": "syntaxmp-tokenizer",
+          "version": {
+            "requires": "0.3.0-js1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-wasm-js-0.3.0-js1.klib",
+          "url": "syntaxmp-wasm-js-0.3.0-js1.klib",
+          "size": 29796,
+          "sha512": "3bea2d61368420d259fdfbc4757e12093d598c474b15e3e91025bc88fd03cab9be7b35409ae27211fa42937fac518821572d7dfcf1c5e31016d229520b2a1a63",
+          "sha256": "69f3f5bfb434b35093e6dd2313ef67d4e6d44658afbccc7ec34c22ef51500356",
+          "sha1": "1b8fe7476486134453e54318b2ffac914a5c2eba",
+          "md5": "d1ddefa8f18d2807126823e6aae3a13d"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "syntaxmp-wasm-js-0.3.0-js1-sources.jar",
+          "url": "syntaxmp-wasm-js-0.3.0-js1-sources.jar",
+          "size": 6710,
+          "sha512": "d4a628afc5fc33d7f5e1cd9c2f3da3c996cad08296004e7ff278591cf123b03f5d37234c497fc3ffefbd4ffd3153c57573d1e54e626768af4cfd0b61135c7089",
+          "sha256": "cb0fa2f44f8962a34fb285bd09c31c69c40ae58a562876cd79d21d97e00c75e8",
+          "sha1": "546904e8be27422d62b3160dcfae5032d0f59f8e",
+          "md5": "faff175722915bc7ccb750f15a494e99"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "com.gallatinapps.syntaxmp",
+          "module": "syntaxmp-tokenizer",
+          "version": {
+            "requires": "0.3.0-js1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-0.3.0-js1.kotlin_resources.zip",
+          "url": "syntaxmp-wasm-js-0.3.0-js1-kotlin_resources.kotlin_resources.zip",
+          "size": 356,
+          "sha512": "ce598437c789676a9c442f1b43a0a2a0c3dd64c06b900c2cc27d32cc78b737d87894029401079c6cb6cfd6f29d992a93aabca95d7cb537b035cff02d3eec9e59",
+          "sha256": "2d165675f768adaf4f78fa0c04e49e21670f727b9fdb67e2d5052d0bc883fb8c",
+          "sha1": "57aed00a667fe07662816a7620c7751840c5f824",
+          "md5": "ba64da5d6de0b1351f743abfed5bca7d"
+        }
+      ]
+    }
+  ]
+}

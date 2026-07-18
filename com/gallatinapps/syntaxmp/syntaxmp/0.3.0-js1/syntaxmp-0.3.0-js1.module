@@ -1,0 +1,469 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.gallatinapps.syntaxmp",
+    "module": "syntaxmp",
+    "version": "0.3.0-js1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.gallatinapps.syntaxmp",
+          "module": "syntaxmp-tokenizer",
+          "version": {
+            "requires": "0.3.0-js1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-metadata-0.3.0-js1.jar",
+          "url": "syntaxmp-0.3.0-js1.jar",
+          "size": 5801,
+          "sha512": "d2cfad36995c4a1c324c144dac7187df665e1dba284aaa4a5e5413595da874f114f10dda9525aaace890225c4bf9edb64f6b1e45dbe69a0a673ef913d2a34804",
+          "sha256": "95d726f6238b69e197e01f990c393d5b2235aeb63f1be652cd91cf45ebcc3fbe",
+          "sha1": "046cf8dee4d37f864d70fd7c73b93944c1d2335a",
+          "md5": "0c466c2f586114200f307cf2bb7c0d00"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "syntaxmp-kotlin-0.3.0-js1-sources.jar",
+          "url": "syntaxmp-0.3.0-js1-sources.jar",
+          "size": 6710,
+          "sha512": "d4a628afc5fc33d7f5e1cd9c2f3da3c996cad08296004e7ff278591cf123b03f5d37234c497fc3ffefbd4ffd3153c57573d1e54e626768af4cfd0b61135c7089",
+          "sha256": "cb0fa2f44f8962a34fb285bd09c31c69c40ae58a562876cd79d21d97e00c75e8",
+          "sha1": "546904e8be27422d62b3160dcfae5032d0f59f8e",
+          "md5": "faff175722915bc7ccb750f15a494e99"
+        }
+      ]
+    },
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-android/0.3.0-js1/syntaxmp-android-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-android",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-android/0.3.0-js1/syntaxmp-android-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-android",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-android/0.3.0-js1/syntaxmp-android-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-android",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-iosarm64/0.3.0-js1/syntaxmp-iosarm64-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-iosarm64",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-iosarm64/0.3.0-js1/syntaxmp-iosarm64-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-iosarm64",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "iosArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-iosarm64/0.3.0-js1/syntaxmp-iosarm64-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-iosarm64",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-iosarm64/0.3.0-js1/syntaxmp-iosarm64-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-iosarm64",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-iossimulatorarm64/0.3.0-js1/syntaxmp-iossimulatorarm64-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-iossimulatorarm64",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-iossimulatorarm64/0.3.0-js1/syntaxmp-iossimulatorarm64-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-iossimulatorarm64",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresources",
+        "org.gradle.usage": "kotlin-multiplatformresources",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-iossimulatorarm64/0.3.0-js1/syntaxmp-iossimulatorarm64-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-iossimulatorarm64",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-iossimulatorarm64/0.3.0-js1/syntaxmp-iossimulatorarm64-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-iossimulatorarm64",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "jsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-js/0.3.0-js1/syntaxmp-js-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-js",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "jsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-js/0.3.0-js1/syntaxmp-js-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-js",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "jsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-js/0.3.0-js1/syntaxmp-js-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-js",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "jsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.js.compiler": "ir",
+        "org.jetbrains.kotlin.platform.type": "js"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-js/0.3.0-js1/syntaxmp-js-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-js",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-jvm/0.3.0-js1/syntaxmp-jvm-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-jvm",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-jvm/0.3.0-js1/syntaxmp-jvm-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-jvm",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-jvm/0.3.0-js1/syntaxmp-jvm-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-jvm",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-wasm-js/0.3.0-js1/syntaxmp-wasm-js-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-wasm-js",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-wasm-js/0.3.0-js1/syntaxmp-wasm-js-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-wasm-js",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-wasm-js/0.3.0-js1/syntaxmp-wasm-js-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-wasm-js",
+        "version": "0.3.0-js1"
+      }
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "available-at": {
+        "url": "../../syntaxmp-wasm-js/0.3.0-js1/syntaxmp-wasm-js-0.3.0-js1.module",
+        "group": "com.gallatinapps.syntaxmp",
+        "module": "syntaxmp-wasm-js",
+        "version": "0.3.0-js1"
+      }
+    }
+  ]
+}

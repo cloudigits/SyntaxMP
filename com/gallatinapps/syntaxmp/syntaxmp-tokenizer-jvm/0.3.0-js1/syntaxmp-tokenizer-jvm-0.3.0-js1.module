@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../syntaxmp-tokenizer/0.3.0-js1/syntaxmp-tokenizer-0.3.0-js1.module",
+    "group": "com.gallatinapps.syntaxmp",
+    "module": "syntaxmp-tokenizer",
+    "version": "0.3.0-js1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-tokenizer-jvm-0.3.0-js1.jar",
+          "url": "syntaxmp-tokenizer-jvm-0.3.0-js1.jar",
+          "size": 622005,
+          "sha512": "45549f56d2a768736308cd6622be5860ac213504d4e20b73601c1e8243caa38a69bfb842bb65f51e3e533238d75dbfba7f31ae69eb3ccb2e3563909ed31cb72f",
+          "sha256": "ab2f43aa8863f16013dcc611d662bd2e7ae33899fc1eae074feefbcdccf15470",
+          "sha1": "42dc7b8fb21732027a484d91fa51b356efe1b2d5",
+          "md5": "05afd7568aac6a7a71390343f9bf7523"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-tokenizer-jvm-0.3.0-js1.jar",
+          "url": "syntaxmp-tokenizer-jvm-0.3.0-js1.jar",
+          "size": 622005,
+          "sha512": "45549f56d2a768736308cd6622be5860ac213504d4e20b73601c1e8243caa38a69bfb842bb65f51e3e533238d75dbfba7f31ae69eb3ccb2e3563909ed31cb72f",
+          "sha256": "ab2f43aa8863f16013dcc611d662bd2e7ae33899fc1eae074feefbcdccf15470",
+          "sha1": "42dc7b8fb21732027a484d91fa51b356efe1b2d5",
+          "md5": "05afd7568aac6a7a71390343f9bf7523"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "syntaxmp-tokenizer-jvm-0.3.0-js1-sources.jar",
+          "url": "syntaxmp-tokenizer-jvm-0.3.0-js1-sources.jar",
+          "size": 134675,
+          "sha512": "ad9f204f2aba5ff44880cda3f03bb63ca73e6eb12699d59409c44775e62a58fc114aad842e778777d5cbcb473990dcaa2f92795074b84ed1c5e616f9fd690697",
+          "sha256": "242d66e150783bed7032c27f0f6948d013fb0e0bddc1650de8bef91f1a27efbe",
+          "sha1": "c3ac6f3fb325027e190b33f4cff29387357dd6fd",
+          "md5": "e64a0231b92547cb21638cf26a909b33"
+        }
+      ]
+    }
+  ]
+}

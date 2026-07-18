@@ -1,0 +1,137 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../syntaxmp/0.3.0-js1/syntaxmp-0.3.0-js1.module",
+    "group": "com.gallatinapps.syntaxmp",
+    "module": "syntaxmp",
+    "version": "0.3.0-js1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.gallatinapps.syntaxmp",
+          "module": "syntaxmp-tokenizer",
+          "version": {
+            "requires": "0.3.0-js1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp.aar",
+          "url": "syntaxmp-android-0.3.0-js1.aar",
+          "size": 21110,
+          "sha512": "56fda14a95f52751ac58c61e3fc7cf564294b0f92b11a7613eb786b505663d0620f7dbde318b73b39f20bc5965bd940a76b2310acba55678d2a9b0bd826dbe99",
+          "sha256": "109d183d13b21956ce6ffbd6f5846dc6a9a0e55837ef35a7fa6ef458b3292c7c",
+          "sha1": "8f3102bea304859534506715d291cb9cb9842eef",
+          "md5": "49e7928a54961fa212355af9ce93221e"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.gallatinapps.syntaxmp",
+          "module": "syntaxmp-tokenizer",
+          "version": {
+            "requires": "0.3.0-js1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.runtime",
+          "module": "runtime",
+          "version": {
+            "requires": "1.11.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.ui",
+          "module": "ui",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp.aar",
+          "url": "syntaxmp-android-0.3.0-js1.aar",
+          "size": 21110,
+          "sha512": "56fda14a95f52751ac58c61e3fc7cf564294b0f92b11a7613eb786b505663d0620f7dbde318b73b39f20bc5965bd940a76b2310acba55678d2a9b0bd826dbe99",
+          "sha256": "109d183d13b21956ce6ffbd6f5846dc6a9a0e55837ef35a7fa6ef458b3292c7c",
+          "sha1": "8f3102bea304859534506715d291cb9cb9842eef",
+          "md5": "49e7928a54961fa212355af9ce93221e"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "syntaxmp-android-0.3.0-js1-sources.jar",
+          "url": "syntaxmp-android-0.3.0-js1-sources.jar",
+          "size": 6710,
+          "sha512": "d4a628afc5fc33d7f5e1cd9c2f3da3c996cad08296004e7ff278591cf123b03f5d37234c497fc3ffefbd4ffd3153c57573d1e54e626768af4cfd0b61135c7089",
+          "sha256": "cb0fa2f44f8962a34fb285bd09c31c69c40ae58a562876cd79d21d97e00c75e8",
+          "sha1": "546904e8be27422d62b3160dcfae5032d0f59f8e",
+          "md5": "faff175722915bc7ccb750f15a494e99"
+        }
+      ]
+    }
+  ]
+}

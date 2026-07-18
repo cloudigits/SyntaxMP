@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../syntaxmp-tokenizer/0.3.0-js1/syntaxmp-tokenizer-0.3.0-js1.module",
+    "group": "com.gallatinapps.syntaxmp",
+    "module": "syntaxmp-tokenizer",
+    "version": "0.3.0-js1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-tokenizer-wasm-js-0.3.0-js1.klib",
+          "url": "syntaxmp-tokenizer-wasm-js-0.3.0-js1.klib",
+          "size": 686038,
+          "sha512": "3801d4e7ed6fc23372da8bb4b5dc5659d3894434ff1de1f8535e971ba1cf38ba231a05acf3d7122222b4e32fcfe99964f0b07bef75d0a453fafa1e207d8e50c6",
+          "sha256": "168ff5ac105797d4448df990f146cb2c153503439b17d96234467e39055e253b",
+          "sha1": "05c17c84b290e9d146f392e3507676b15a9df33d",
+          "md5": "edd2df6bab1511c9e6b30238768904b7"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-tokenizer-wasm-js-0.3.0-js1.klib",
+          "url": "syntaxmp-tokenizer-wasm-js-0.3.0-js1.klib",
+          "size": 686038,
+          "sha512": "3801d4e7ed6fc23372da8bb4b5dc5659d3894434ff1de1f8535e971ba1cf38ba231a05acf3d7122222b4e32fcfe99964f0b07bef75d0a453fafa1e207d8e50c6",
+          "sha256": "168ff5ac105797d4448df990f146cb2c153503439b17d96234467e39055e253b",
+          "sha1": "05c17c84b290e9d146f392e3507676b15a9df33d",
+          "md5": "edd2df6bab1511c9e6b30238768904b7"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "syntaxmp-tokenizer-wasm-js-0.3.0-js1-sources.jar",
+          "url": "syntaxmp-tokenizer-wasm-js-0.3.0-js1-sources.jar",
+          "size": 134675,
+          "sha512": "ad9f204f2aba5ff44880cda3f03bb63ca73e6eb12699d59409c44775e62a58fc114aad842e778777d5cbcb473990dcaa2f92795074b84ed1c5e616f9fd690697",
+          "sha256": "242d66e150783bed7032c27f0f6948d013fb0e0bddc1650de8bef91f1a27efbe",
+          "sha1": "c3ac6f3fb325027e190b33f4cff29387357dd6fd",
+          "md5": "e64a0231b92547cb21638cf26a909b33"
+        }
+      ]
+    }
+  ]
+}

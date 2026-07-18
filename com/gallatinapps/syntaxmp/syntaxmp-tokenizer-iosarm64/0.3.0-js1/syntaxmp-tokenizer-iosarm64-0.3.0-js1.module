@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../syntaxmp-tokenizer/0.3.0-js1/syntaxmp-tokenizer-0.3.0-js1.module",
+    "group": "com.gallatinapps.syntaxmp",
+    "module": "syntaxmp-tokenizer",
+    "version": "0.3.0-js1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.3.0"
+    }
+  },
+  "variants": [
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-tokenizer-iosArm64Main-0.3.0-js1.klib",
+          "url": "syntaxmp-tokenizer-iosarm64-0.3.0-js1.klib",
+          "size": 687497,
+          "sha512": "c2cf6643a00aa6efbe528c9d689f6115f9f66b13c28c378136ed2702b8321c0ace2d1193758bd12e46bca9f97b9e2055bcefaab3fbfe0d30fb9707b222291c83",
+          "sha256": "85381170d5dba652cb162751fdd4e23026f2cab501d51c053c63649d624275bc",
+          "sha1": "14a17eba8f5d0f837c8f3d804f664aa117cb4e9a",
+          "md5": "9abcadde7deac4db8defd743392b1046"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "files": [
+        {
+          "name": "syntaxmp-tokenizer-iosarm64-0.3.0-js1-sources.jar",
+          "url": "syntaxmp-tokenizer-iosarm64-0.3.0-js1-sources.jar",
+          "size": 134675,
+          "sha512": "ad9f204f2aba5ff44880cda3f03bb63ca73e6eb12699d59409c44775e62a58fc114aad842e778777d5cbcb473990dcaa2f92795074b84ed1c5e616f9fd690697",
+          "sha256": "242d66e150783bed7032c27f0f6948d013fb0e0bddc1650de8bef91f1a27efbe",
+          "sha1": "c3ac6f3fb325027e190b33f4cff29387357dd6fd",
+          "md5": "e64a0231b92547cb21638cf26a909b33"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.3.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "syntaxmp-tokenizer-iosarm64-0.3.0-js1-metadata.jar",
+          "url": "syntaxmp-tokenizer-iosarm64-0.3.0-js1-metadata.jar",
+          "size": 261,
+          "sha512": "1487e5a20c9e4d74f298e07c42e96a61be11b7a768c3fbc199ee138cd68e1fc2267d1cfe3f11f288acc05df755315344d052cc5f6f751f126ab4fe1caa5125ea",
+          "sha256": "c6deada2fac53b8ea6523dbda77597b128006674616f140f04df23264c6d1aa3",
+          "sha1": "2ad14aed781c4a73ed4dbb421966d408a0a06686",
+          "md5": "f43436d6bec321290f6af228ad602604"
+        }
+      ]
+    }
+  ]
+}
